@@ -1,7 +1,7 @@
 #import "../colors.typ": colors-cmyk, colors-rgb
 #import "../get-logo.typ": get-logo
 
-#let poster(
+#let poster-1(
   /// ### Metadata
 
   /// The authors of the poster.

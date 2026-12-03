@@ -322,6 +322,7 @@
   footer-markers: true,
   logo: auto,
   show-logo: true,
+  show-strong-with-alert: false,
   pympress: false,
   pympress-prioritise-sys-inputs: true, // sys.inputs("pympress"), if given, overrides `pympress`
   handout: false,
@@ -349,6 +350,7 @@
   show: touying-slides.with(
     config-page(paper: "presentation-" + aspect-ratio, margin: (left: 1.2cm, right: logo.width + 2*7mm, top: 2.2cm, bottom: 1cm)),
     config-common(
+      show-strong-with-alert: show-strong-with-alert,
       slide-fn: slide,
       notes-fn: notes,
       ..get-pympress-config-common-dict-args(pympress, pympress-prioritise-sys-inputs),

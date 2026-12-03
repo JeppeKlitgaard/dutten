@@ -28,7 +28,7 @@
     return image("_assets/logos/" + filename, ..img-args)
 
   } else if c.space() == rgb {
-    return jutils.recolor-svg(path("_assets/dtu_logo.svg"), c)
+    return jutils.recolor-svg(path("_assets/dtu_logo.svg"), c, ..img-args)
 
   } else {
     panic("logo(c) expects a color in RGB or CMYK color space")
